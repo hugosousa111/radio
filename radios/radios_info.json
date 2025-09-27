@@ -1,0 +1,22 @@
+{
+  "27665": {
+    "radio": "Conexão Forró",
+    "cidade": "Santana do Acaraú",
+    "estado": "Ceará",
+    "pais": "Brasil",
+    "favorite": true
+  },
+  "33954": {
+    "radio": "Seis de Abril 98.7 FM",
+    "cidade": "Cruz",
+    "estado": "Ceará",
+    "pais": "Brasil",
+    "favorite": false
+  },
+  "5314": {
+    "radio": "NewsTalk 93.7 FM",
+    "cidade": "Kingston",
+    "pais": "Jamaica",
+    "favorite": false
+  }
+}
